@@ -2,8 +2,10 @@
 !/javascriptsource/**/node_modules/
 /*.launch
 /.classpath
+/.classpath [0-9]*
 /.mendix-cache/
 /.project
+/.project [0-9]*
 /deployment/
 /javasource/*/proxies/
 /javasource/system/
